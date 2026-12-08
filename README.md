@@ -90,7 +90,7 @@ statistical fitting, Monte Carlo methods, dynamical systems, and hypothesis
 testing.
 
 <p align="center">
-  <img src="./Num_methods/figures/README-overview.png" alt="Logistic-map bifurcation diagram from notebook cell 7" width="80%">
+  <img src="./Num_methods/figures/README-overview.png" alt="Logistic-map bifurcation diagram from notebook cell 7" width="50%">
 </p>
 
 - [Feigenbaum universality](./Num_methods/Pr0_Universalidad_de_Feigenbaum.ipynb)
