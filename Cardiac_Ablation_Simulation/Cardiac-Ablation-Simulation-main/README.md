@@ -1,5 +1,5 @@
 # Cardiac Ablation Treatment Modeling (IVS)
-
+#Repo made with Sergi Martinez Almansa, Yixuan Qiu and Miguel Ángel Hipólito
 This repository contains the implementation of various numerical methods to simulate temperature evolution within the Interventricular Septum (IVS) during cardiac ablation treatment.
 
 The main objective is to solve the one-dimensional **Heat Equation** to model how thermal energy propagates through the tissue, comparing different temporal discretization schemes.
