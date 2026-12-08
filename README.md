@@ -89,16 +89,9 @@ The numerical-methods notebooks cover probability, stochastic processes,
 statistical fitting, Monte Carlo methods, dynamical systems, and hypothesis
 testing.
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="./Num_methods/figures/README-overview.png" alt="Feigenbaum universality graph" width="100%">
-    </td>
-    <td align="center" width="50%">
-      <img src="./Num_methods/figures/README-overview-2.png" alt="Numerical-methods second graph" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./Num_methods/figures/README-overview.png" alt="Logistic-map bifurcation diagram from notebook cell 7" width="80%">
+</p>
 
 - [Feigenbaum universality](./Num_methods/Pr0_Universalidad_de_Feigenbaum.ipynb)
 - [Monte Carlo](./Num_methods/Pr1_Montecarlo)
