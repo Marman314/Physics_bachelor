@@ -109,16 +109,9 @@ testing.
 This folder contains thermodynamic simulations and virial-coefficient fitting,
 including a three-level system and experimental \(B_2(T)\) data.
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="./Statistical_mech/figures/README-overview.png" alt="Statistical mechanics virial-coefficient graph" width="100%">
-    </td>
-    <td align="center" width="50%">
-      <img src="./Statistical_mech/figures/README-overview-2.png" alt="Statistical mechanics three-level graph" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./Statistical_mech/figures/README-overview.png" alt="Metropolis-Hastings energy convergence and relative state frequencies" width="100%">
+</p>
 
 - [Three-level-system notebook](./Statistical_mech/Simulacio%20TMe%203%20nivells.ipynb)
 - [Virial-coefficient notebook](./Statistical_mech/Entrega%204%20codi)
