@@ -106,7 +106,7 @@ testing.
 
 ## Statistical mechanics
 
-This folder contains thermodynamic simulations and virial-coefficient fitting,
+This folder contains thermodynamic simulations  using the metropolis-hastings algorithm and virial-coefficient fitting,
 including a three-level system and experimental \(B_2(T)\) data.
 
 <p align="center">
